@@ -1,0 +1,77 @@
+/* =============================================
+   animations.css — Tejas Kesarkar Portfolio
+   ============================================= */
+
+/* ─── KEYFRAMES ─── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(22px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-12px); }
+}
+
+@keyframes pulse {
+  0%, 100% { box-shadow: 0 0 12px var(--accent-blue-glow); }
+  50%       { box-shadow: 0 0 28px var(--accent-blue-glow); }
+}
+
+@keyframes slideInLeft {
+  from { opacity: 0; transform: translateX(-30px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes typewriter {
+  from { border-right-color: var(--accent-blue); }
+  to   { border-right-color: transparent; }
+}
+
+/* ─── HERO ENTRY ANIMATIONS ─── */
+.hero-tag     { animation: fadeUp 0.6s 0.0s ease both; }
+.hero-title   { animation: fadeUp 0.6s 0.1s ease both; }
+.hero-sub     { animation: fadeUp 0.6s 0.2s ease both; }
+.hero-btns    { animation: fadeUp 0.6s 0.3s ease both; }
+.hero-social  { animation: fadeUp 0.6s 0.4s ease both; }
+.hero-stats   { animation: fadeUp 0.7s 0.5s ease both; }
+.hero-avatar  { animation: fadeUp 0.7s 0.15s ease both; }
+
+/* ─── AVATAR FLOAT ─── */
+.avatar-ring {
+  animation: float 5s ease-in-out infinite;
+}
+
+/* ─── TIMELINE DOT PULSE ─── */
+.timeline-dot {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+/* ─── SCROLL REVEAL (toggled by JS) ─── */
+.reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.55s ease, transform 0.55s ease;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ─── REDUCED MOTION ─── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
