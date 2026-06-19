@@ -3,7 +3,7 @@
 Personal portfolio website of **Tejas Kesarkar**, Java Full Stack Developer & MCA Student at JSPM College, Pune.
 
 ## 🌐 Live Demo
-> Deploy via GitHub Pages and add your link here.
+https://my-portfolio-eight-liart-x1nfl2r2eu.vercel.app/
 
 ---
 
